@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "name": "tavern-ledger",
+  "version": "1.2.2",
+  "scriptUrl": "https://raw.githubusercontent.com/LuCEm425/tavern-ledger/main/tavern-ledger-script.json",
+  "notes": "- **GitHub 自动更新**：每约 6 小时检查一次更新清单；发现新版本后只弹窗提示，确认后才下载、校验并替换当前酒馆助手脚本，随后刷新酒馆页面。替换会保留脚本的启用状态、脚本数据、按钮和本机账本设置。\n- **清空缓存重扫**：历史补算区新增“只重置历史补算”和“全部清零重扫”两个按钮，均需确认；前者扣除上次历史补算贡献并保留实时计数，后者清空全部统计后按当前本地聊天重扫。\n- **模型调用 URL**：模型卡片显示实际调用接口的 URL（自动去掉 query、fragment 和认证信息）；支持自定义接口、反向代理和文本生成接口。历史补算拿不到当时 URL 的模型显示“历史未记录”。\n- **发布构建**：构建同时生成 `dist/tavern-ledger-script.json` 与 `dist/update-manifest.json`，供 GitHub 仓库根目录发布；更新脚本会校验版本、脚本 ID 和 SHA-256。\n- **升级说明**：v1.2.1 本身没有自动更新代码，需要手动导入一次 v1.2.2；此后才能走自动更新。旧版历史补算没有保存可撤销明细，安装后第一次清历史请用“全部清零重扫”。",
+  "publishedAt": "2026-12-23T18:58:30.977Z",
+  "scriptSha256": "2f117e8fa8dcfaad906aa58b2bdb07ca7c4cbd6ed256d43bede6db68358f0152"
+}
