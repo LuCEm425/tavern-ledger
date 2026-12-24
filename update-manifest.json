@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "name": "tavern-ledger",
-  "version": "1.2.5",
+  "version": "1.2.6",
   "scriptUrl": "https://raw.githubusercontent.com/LuCEm425/tavern-ledger/main/tavern-ledger-script.json",
-  "notes": "- **社区排行后端切换到美国站点**：新的 HTTPS 后端已通过 `/api/health`、同步写入和移除数据验证，不再受中国大陆 ICP 拦截影响。\n- 前端界面、设置和确认弹窗仍然不显示排行服务器地址，玩家不需要填写。\n- 版本号升到 1.2.5，便于已安装 v1.2.2～v1.2.4 的用户通过自动更新拿到新站点地址。\n- 本次只更换构建中的社区排行地址，其他功能和 UI 与 v1.2.4 相同。",
-  "publishedAt": "2026-12-24T10:24:30.728Z",
-  "scriptSha256": "e60ab36966d356b7eecb7bedab5a738e4f9868c89278b07cc0b1fa65a6724a3b"
+  "notes": "- **修复自动更新误报“脚本 ID 不匹配”**：酒馆助手导入脚本时会强制生成新的随机脚本 ID，旧版更新校验错误地要求 GitHub 下载文件的 ID 与当前脚本 ID 相同，导致通过导入安装的副本无法自动更新。\n- 更新现在只校验脚本格式、版本和 SHA-256，替换时沿用当前脚本 ID。\n- **升级提醒**：已安装 v1.2.1–v1.2.5 的用户必须先手动导入一次 v1.2.6，之后才能正常自动更新；这是旧版更新校验本身的问题，无法从服务端远程修复。\n- 排行榜继续使用美国 HTTPS 站点，前端仍不显示服务器地址。",
+  "publishedAt": "2026-12-24T10:53:15.985Z",
+  "scriptSha256": "a3a501114ad5c3282906efa550355aaf3450cbdd50172099f9bc826f4c91e449"
 }
