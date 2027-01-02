@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "name": "tavern-ledger",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "scriptUrl": "https://raw.githubusercontent.com/LuCEm425/tavern-ledger/main/tavern-ledger-script.json",
-  "notes": "- **更新清单签名校验**：发布清单增加 ECDSA P-256 / SHA-256 签名（`signatureAlgorithm` + `signature`）；插件内置公钥并验证清单的规范化 JSON。\n- 需要更新时，缺失签名、签名格式错误或验签不匹配都会中止；私钥只在构建端使用，不进入脚本、安装 JSON、更新包或完整包。\n- 签名私钥保存在本地 `.secrets/update-signing-key.pem`（已加入 `.gitignore`）。以后每次 `npm run build:release` 都自动用这把私钥签名清单；请务必单独备份。\n- 保留 v1.2.8 的 SHA-256 / 域名白名单，以及 v1.2.9 的更新回滚、关闭自动检查、跳过版本。\n- 保留 v1.2.7 的流式历史读取、断点续扫、跳过损坏存档和 TauriTavern 适配。",
-  "publishedAt": "2026-12-26T16:16:21.490Z",
-  "scriptSha256": "12598224cd003269b16e64b4a05a7d86a72b42c6fe3ed7d82975ebd94239dfda",
+  "notes": "- **最近使用模型拆成两个统计**：“总调用”保留现有按模型累计的列表；“最近调用”按时间倒序显示最近的模型调用记录，包括时间、模型、调用 URL 和是否重roll。\n- **模型调用趋势图**：点开“总调用”里的某个模型，可展开按日调用折线图；支持 7 天、30 天、90 天和全部范围，显示当前范围调用数、峰值和累计数。\n- **最近调用保留 30 条**：实时 AI 调用会记录精确时间与 URL；读取历史时会补入最近的历史 AI 调用（历史缺少当时 URL，显示“历史未记录 URL”），总列表最多保留 30 条。\n- 历史补算的可撤销贡献新增模型按日明细和历史最近调用，只重置历史/全部清零时会正确扣除或重建，不会重复加数。\n- 模型按日明细和最近调用会随账本备份导出/导入；旧备份仍可导入。\n- 保留 v1.3.0 的更新清单签名校验和 v1.2.9 的更新回滚/自动检查控制。",
+  "publishedAt": "2027-01-02T08:44:29.891Z",
+  "scriptSha256": "88d80b54daddf54162e89f7bd63d153e81008ef825caf1adafc335d89036a0fb",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "signature": "wG5dFDK8Jp6mEycdYDOm8jYn2gPdyuqnNaNpT9/AUZp+6SKhqh4PVofsXQszai9VmefWeJsrRZE/IKtHkrTBBw=="
+  "signature": "ob4oJn10sBQ194vsMdHZuZT7dRCuYNVkJukpR7tzXmt9HiUyzTQq5+HOfidfe1PhEjEHhKCcusgTuRJa4ypUjQ=="
 }
