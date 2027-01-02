@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "name": "tavern-ledger",
-  "version": "1.3.4",
+  "version": "1.3.5",
   "scriptUrl": "https://raw.githubusercontent.com/LuCEm425/tavern-ledger/main/tavern-ledger-script.json",
-  "notes": "- 旧摘要和当前本地聊天扫描结果不一致时，不再强制“全部重算”，而是弹出选择：**保留旧历史** 或 **使用新历史**。\n- 保留旧历史：当前账本总数和现有使用记录不变；同时补建一份可继续重扫的历史贡献。\n- 使用新历史：保留安装后的实时总数，扣除旧历史估算并换成新扫描结果；不需要清空实时统计。\n- 旧版只保存了历史总数，没有按日/按模型/按小时的旧历史明细。按模型和按小时的新旧替换会按新扫描比例估算；总数和按日会按所选历史替换。确认弹窗里会明确说明。\n- 保留“全部重算”作为独立按钮，但历史不一致时不会再强制使用它。",
-  "publishedAt": "2027-01-02T09:30:51.434Z",
-  "scriptSha256": "db2eae6356e68536ea30f8cd616cb7b437f163b84b15a095a83235f6d90c6f66",
+  "notes": "- **重新读取/只补算历史不再修改“最近调用”**：历史扫描、历史贡献扣减、旧/新历史选择、旧补算核对都不会增删或覆盖最近调用列表。\n- “最近调用”改为只保留实时 AI 调用，仍按时间倒序保留最近 30 条；“总调用”和模型按日趋势仍然包含历史补算。\n- “全部重算”仍会清空最近调用，这是完整重算的预期行为；正常的“保留使用记录，只补算历史”不会清空它。\n- 更新界面说明，明确最近调用只记录实时调用，读取历史不会覆盖或补入。",
+  "publishedAt": "2027-01-02T09:42:20.208Z",
+  "scriptSha256": "4275199d278444564eb5bb06ff16dafec6b0b3a77115f945feedf945a658f0bd",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "signature": "gblhePYp542JRQAzUDUh0Xg7yNjpC8Xv0j5+KVRWJGOW8vWkPI1rsfmsG0GwmU6aTeID9V0dPixPzERY8aVghw=="
+  "signature": "sHTj2xUlBPo2n0lft5G2KXRzkbMFGmyLzuhGKnixS8jYtMe0Jo156vSs6W8fHwH5zcDVuRuHHd3LYExmR9tOsw=="
 }
