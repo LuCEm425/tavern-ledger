@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "name": "tavern-ledger",
-  "version": "1.3.3",
+  "version": "1.3.4",
   "scriptUrl": "https://raw.githubusercontent.com/LuCEm425/tavern-ledger/main/tavern-ledger-script.json",
-  "notes": "- **历史区只保留两个主按钮**：\n1. **保留使用记录，只补算历史**：首次读取、重复重扫、旧版无明细核对补建都合并到这个按钮；安装后的实时统计保留。\n2. **全部重算**：清空本机统计后按当前本地聊天文件全部重算。\n- 删除重复的“读取/重新读取历史记录”按钮、单独的“只重置历史补算”按钮和历史区里的“先导出一份账本”（数据与设置区仍有导出）。\n- 旧版无明细时，点“保留使用记录，只补算历史”会先核对旧摘要与当前本地聊天：\n- 总数一致：只补建历史明细和模型/最近调用明细，不改账本数字；\n- 总数不一致：中止并提示使用“全部重算”，不会悄悄扣掉实时记录。\n- “全部重算”后也会保存可撤销历史明细，之后可以继续只补算历史。\n- 统一文案和确认弹窗为“保留使用记录，只补算历史”和“全部重算”。",
-  "publishedAt": "2027-01-02T09:16:58.449Z",
-  "scriptSha256": "50fc5666d6def789e53bfe65a8893dfc6729859799710a84c413e272268a5fa6",
+  "notes": "- 旧摘要和当前本地聊天扫描结果不一致时，不再强制“全部重算”，而是弹出选择：**保留旧历史** 或 **使用新历史**。\n- 保留旧历史：当前账本总数和现有使用记录不变；同时补建一份可继续重扫的历史贡献。\n- 使用新历史：保留安装后的实时总数，扣除旧历史估算并换成新扫描结果；不需要清空实时统计。\n- 旧版只保存了历史总数，没有按日/按模型/按小时的旧历史明细。按模型和按小时的新旧替换会按新扫描比例估算；总数和按日会按所选历史替换。确认弹窗里会明确说明。\n- 保留“全部重算”作为独立按钮，但历史不一致时不会再强制使用它。",
+  "publishedAt": "2027-01-02T09:30:51.434Z",
+  "scriptSha256": "db2eae6356e68536ea30f8cd616cb7b437f163b84b15a095a83235f6d90c6f66",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "signature": "rr5N1pfWZkqsPnLnyB3XWgASjwuBfLMy5G3WSCdfmxLhFhtkPTFMFDVu3teFZbkP0d4KaS+rAii/IpVMon+/xg=="
+  "signature": "gblhePYp542JRQAzUDUh0Xg7yNjpC8Xv0j5+KVRWJGOW8vWkPI1rsfmsG0GwmU6aTeID9V0dPixPzERY8aVghw=="
 }
