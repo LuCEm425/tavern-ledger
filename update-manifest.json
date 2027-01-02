@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "name": "tavern-ledger",
-  "version": "1.3.1",
+  "version": "1.3.3",
   "scriptUrl": "https://raw.githubusercontent.com/LuCEm425/tavern-ledger/main/tavern-ledger-script.json",
-  "notes": "- **最近使用模型拆成两个统计**：“总调用”保留现有按模型累计的列表；“最近调用”按时间倒序显示最近的模型调用记录，包括时间、模型、调用 URL 和是否重roll。\n- **模型调用趋势图**：点开“总调用”里的某个模型，可展开按日调用折线图；支持 7 天、30 天、90 天和全部范围，显示当前范围调用数、峰值和累计数。\n- **最近调用保留 30 条**：实时 AI 调用会记录精确时间与 URL；读取历史时会补入最近的历史 AI 调用（历史缺少当时 URL，显示“历史未记录 URL”），总列表最多保留 30 条。\n- 历史补算的可撤销贡献新增模型按日明细和历史最近调用，只重置历史/全部清零时会正确扣除或重建，不会重复加数。\n- 模型按日明细和最近调用会随账本备份导出/导入；旧备份仍可导入。\n- 保留 v1.3.0 的更新清单签名校验和 v1.2.9 的更新回滚/自动检查控制。",
-  "publishedAt": "2027-01-02T08:44:29.891Z",
-  "scriptSha256": "88d80b54daddf54162e89f7bd63d153e81008ef825caf1adafc335d89036a0fb",
+  "notes": "- **历史区只保留两个主按钮**：\n1. **保留使用记录，只补算历史**：首次读取、重复重扫、旧版无明细核对补建都合并到这个按钮；安装后的实时统计保留。\n2. **全部重算**：清空本机统计后按当前本地聊天文件全部重算。\n- 删除重复的“读取/重新读取历史记录”按钮、单独的“只重置历史补算”按钮和历史区里的“先导出一份账本”（数据与设置区仍有导出）。\n- 旧版无明细时，点“保留使用记录，只补算历史”会先核对旧摘要与当前本地聊天：\n- 总数一致：只补建历史明细和模型/最近调用明细，不改账本数字；\n- 总数不一致：中止并提示使用“全部重算”，不会悄悄扣掉实时记录。\n- “全部重算”后也会保存可撤销历史明细，之后可以继续只补算历史。\n- 统一文案和确认弹窗为“保留使用记录，只补算历史”和“全部重算”。",
+  "publishedAt": "2027-01-02T09:16:58.449Z",
+  "scriptSha256": "50fc5666d6def789e53bfe65a8893dfc6729859799710a84c413e272268a5fa6",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "signature": "ob4oJn10sBQ194vsMdHZuZT7dRCuYNVkJukpR7tzXmt9HiUyzTQq5+HOfidfe1PhEjEHhKCcusgTuRJa4ypUjQ=="
+  "signature": "rr5N1pfWZkqsPnLnyB3XWgASjwuBfLMy5G3WSCdfmxLhFhtkPTFMFDVu3teFZbkP0d4KaS+rAii/IpVMon+/xg=="
 }
